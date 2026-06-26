@@ -5,8 +5,7 @@
 // ─── 0. AUTH GUARD ──────────────────────────────────────────
 (function checkAuthentication() {
     const publicPages = [
-        'login.html', 'register.html', 'auth.html', 'loginpage.html',
-        'settings.html', 'appearance.html', 'notifications.html'
+        'login.html', 'register.html', 'auth.html', 'loginpage.html'
     ];
     const currentPage = window.location.pathname.split('/').pop().toLowerCase();
     const activeSession = localStorage.getItem('session_active_user');
